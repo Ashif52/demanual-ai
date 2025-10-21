@@ -1,0 +1,110 @@
+/* Page Background */
+.calendar-container {
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  padding: 1rem;
+  background: linear-gradient(135deg, #ff1c1c, #1500ff);
+  color: #111;
+  position: relative;
+}
+
+/* Header */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.calendar-header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.calendar-header button {
+  padding: 0.5rem 1rem;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.calendar-header button:hover {
+  background: #dc2626;
+}
+
+/* FullCalendar Customization */
+.fc {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.fc-toolbar-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1e40af;
+}
+
+.fc button {
+  font-weight: bold;
+  color: white;
+  background: #2563eb;
+  border-radius: 0.5rem;
+}
+
+.fc button:hover {
+  background: #1d4ed8;
+}
+
+.fc-event {
+  background-color: #3b82f6 !important;
+  color: white !important;
+  font-weight: bold;
+  border-radius: 0.5rem;
+}
+
+.fc-timegrid-event {
+  font-size: 0.95rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.fc-col-header-cell-cushion {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #1e3a8a;
+}
+
+/* Floating Analog Clock */
+.analog-clock {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 120px;
+  height: 120px;
+  border: 5px solid white;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.analog-clock .hand {
+  position: absolute;
+  width: 50%;
+  height: 2px;
+  background: #fff;
+  transform-origin: 100%;
+  transform: rotate(90deg);
+}
+
+.analog-clock .hour {
+  height: 4px;
+  background: #fff;
+}
